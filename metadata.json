@@ -1,0 +1,7 @@
+{
+  "name": "Smart Farm Wages App",
+  "description": "A comprehensive agricultural attendance and wage tracking application for farmers and supervisors with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
